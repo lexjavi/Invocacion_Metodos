@@ -20,9 +20,9 @@ fun <T: Comparable<T>>  obtenerMayor(dato1:T,dato2:T):T{
     return if(dato1.compareTo(dato2)>0) dato1 else dato2
 }
 //generico exclusivo para numkeros
-fun <T:Number> obtenerMayorNumeros(dato1:T,dato2:T):T{
-    return dato1*dato2
-}
+//fun <T:Number> obtenerMayorNumeros(dato1:T,dato2:T):T{
+//    return 0
+//}
 fun main(){
     nombreFuncion(2,3)
     nombreFuncion("Hola","Mundo")
